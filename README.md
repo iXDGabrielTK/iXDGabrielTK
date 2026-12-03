@@ -33,13 +33,13 @@ A distributed system designed for Pet Shop & Point-of-Sale operations, split int
 ![Java 21](https://img.shields.io/badge/Java_21-1F2937?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1F2937?style=flat&logo=springboot&logoColor=6DB33F)
 ![Spring Security](https://img.shields.io/badge/Spring_Security_%7C_OAuth2-1F2937?style=flat&logo=springsecurity&logoColor=6DB33F)
-![Spring Cloud Gateway](https://img.shields.io/badge/Spring_Cloud_Gateway-1F2937?style=flat)
-![Spring Modulith](https://img.shields.io/badge/Spring_Modulith-1F2937?style=flat)
+![Spring Cloud Gateway](https://img.shields.io/badge/Spring_Cloud_Gateway-1F2937?style=flat&logo=spring&logoColor=6DB33F)
+![Spring Modulith](https://img.shields.io/badge/Spring_Modulith-1F2937?style=flat&logo=spring&logoColor=6DB33F)
 ![Hibernate / JPA](https://img.shields.io/badge/Hibernate_%2F_JPA-1F2937?style=flat&logo=hibernate&logoColor=BCAE79)
 ![Flyway](https://img.shields.io/badge/Flyway-1F2937?style=flat&logo=flyway&logoColor=CC0200)
 
 **Data, Messaging & Observability**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat&logo=postgresql&logoColor=4169E1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat&logo=postgresql&logoColor=699ECA)
 ![Redis](https://img.shields.io/badge/Redis-1F2937?style=flat&logo=redis&logoColor=FF4438)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1F2937?style=flat&logo=rabbitmq&logoColor=FF6600)
 ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat&logo=docker&logoColor=2496ED)
